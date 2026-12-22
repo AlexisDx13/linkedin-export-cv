@@ -30,7 +30,7 @@ pipx install linkedin-export-cv
 Or `pip install linkedin-export-cv` inside a virtual environment.
 
 > [!NOTE]
-> `cv-to-pdf` depends on [WeasyPrint](https://weasyprint.org/), which needs native libraries (Pango and its dependencies) beyond what pip/pipx installs. On Windows this usually means installing them via MSYS2; some Linux distributions also need system packages. See WeasyPrint's [installation guide](https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation) if `cv-to-pdf` fails to import.
+> `cv-to-pdf` depends on [WeasyPrint](https://weasyprint.org/), which needs native libraries (Pango and its dependencies) beyond what pip/pipx installs. On Windows, install the [GTK3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer/releases) (tested) or MSYS2; some Linux distributions also need system packages. See WeasyPrint's [installation guide](https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation) if `cv-to-pdf` fails to import.
 
 ## Usage
 
